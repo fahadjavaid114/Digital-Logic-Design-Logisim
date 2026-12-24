@@ -1,10 +1,19 @@
 # Digital Logic Design — Logisim
 
+**Live demo:** [https://fahadjavaid114.github.io/Digital-Logic-Design-Logisim/](https://fahadjavaid114.github.io/Digital-Logic-Design-Logisim/)
+
 A finite-state-machine circuit from a Digital Logic Design course, built in Logisim 2.7.1. The design uses combinational next-state/output logic and sequential state elements to generate an assigned digit sequence.
 
-## Circuit
+## Local run setup
 
-Open [roll-number-generator.circ](roll-number-generator.circ) in Logisim. It includes two circuits:
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Digital-Logic-Design-Logisim.git
+cd Digital-Logic-Design-Logisim
+```
+
+Install Logisim 2.7.1, then open [roll-number-generator.circ](roll-number-generator.circ) in Logisim. It includes two circuits:
 
 - **Roll-No. Generator**: a four-bit decoder, minterm-driven OR gates, next-state outputs, and four output bits.
 - **Block**: integrates the generator with three D flip-flops, clocks, splitters, and two hexadecimal displays.
